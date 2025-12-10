@@ -85,7 +85,7 @@ public class Graph {
             if (parts.length >= 3) {
                 int iNode = Integer.parseInt(parts[0]); //Nodo i de la arista
                 int jNode = Integer.parseInt(parts[1]); //Nodo j de la arista
-                int cost = Integer.parseInt(parts[2]); //Coste de la arista
+                int cost = (iNode*jNode) % this.yMod; //Coste de la arista
 
                 /*
                 * Añadimos los elementos a la matriz a medida que vamos extrayendo...
